@@ -1,0 +1,36 @@
+{
+  "name": "Kestrel-Meta",
+  "version": "0.1.0",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina"]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["hifi"]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["ont"]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina", "hifi"]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina", "ont"]
+    },
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina", "ont", "hifi"]
+    }
+  ]
+}
